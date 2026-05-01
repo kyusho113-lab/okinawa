@@ -1,0 +1,15 @@
+{
+  "name": "沖繩 2026 邱鈺翔專屬版",
+  "short_name": "Okinawa",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#2D3748",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/854/854831.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
